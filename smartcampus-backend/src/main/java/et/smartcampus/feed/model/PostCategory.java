@@ -1,0 +1,14 @@
+package et.smartcampus.feed.model;
+
+public enum PostCategory {
+    ACADEMIC_QUESTION,
+    UNIVERSITY_LIFE,
+    PROGRAMMING,
+    CYBERSECURITY,
+    ARTIFICIAL_INTELLIGENCE,
+    CAREER,
+    INTERNSHIP,
+    SCHOLARSHIP,
+    STARTUP_IDEAS,
+    GENERAL_DISCUSSION
+}
