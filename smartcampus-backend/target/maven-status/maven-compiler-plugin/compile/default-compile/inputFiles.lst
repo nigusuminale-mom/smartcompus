@@ -88,6 +88,16 @@
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/profile/repository/StudentProfileRepository.java
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/profile/service/DiscoveryService.java
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/profile/service/ProfileService.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/controller/ProjectController.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/dto/ProjectDtos.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/model/ApplicationStatus.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/model/Project.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/model/ProjectMember.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/model/ProjectMemberId.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/model/ProjectStatus.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/repository/ProjectMemberRepository.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/repository/ProjectRepository.java
+/home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/project/service/ProjectService.java
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/qa/controller/QaController.java
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/qa/dto/QaDtos.java
 /home/momye/Documents/smartcompus/smartcampus-backend/src/main/java/et/smartcampus/qa/model/Answer.java

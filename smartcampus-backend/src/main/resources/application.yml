@@ -10,7 +10,7 @@ spring:
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/smartcampus}
     username: ${DB_USERNAME:smartcampus}
-    password: ${DB_PASSWORD:smartcampus_dev_pw}
+    password: ${DB_PASSWORD:momking}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
